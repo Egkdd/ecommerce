@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Junge";
+  src: url(".assets/fonts/Junge-Regular.ttf") format(truetype);
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Junge", serif;
+}
+
+@media (max-width: 768px) {
+  .nav-link {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-link {
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+}
